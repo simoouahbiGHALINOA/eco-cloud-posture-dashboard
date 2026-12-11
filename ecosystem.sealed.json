@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-cloud-posture-dashboard",
+  "iv": "220I0rseDng6h5jA",
+  "authTag": "yIQHON6veLJIx8K1fPNacQ",
+  "ciphertext": "kInSqtQbmawqqiFtslAWGlOS_1fFTHawy5w9oVdtrZ-wjpUGIE92bqKDYlBCgp3bgdJbw-I06R-cyXbGGME4wL5ZIVZCWDVRD4dRGAuZ4ukfyJKe8P8bikC91h-OOd474h45Ccp8BKLo-H2mKIcfUhhWr61yARnUzVMvaUSVCWnGLZk35mUBQpvXByEvHzdOB0uB73iHH4KI1GOEu63Mzd5_vtrj1XsDkIBHmM3SLT9h1RAxTqMFBsvkfGbDwL4VIFC0RU9bRmIbPCwPsTpBupVuXVyC2pHEuEIOn3bM7ML32ub7LHr5_JlHLFSXAthe6eUE51dBuRXiMBaiOjS-nohEcsY7pikpu-pB-F0ZPyIwMlyirHjH8o-jBgiK5Ge7HngvXdzG4e5Ez7ugWetXUyVZsLujo13_FhngF7lY1V2fzviFgFIJKaUGTrOBeApD4CJzLwoW0wt_Fbdnb8TGn1FnNPFbH7fTSPcLeTwRyYgUIvPu2cnkcz9eaMzcU0UGINoXb1wff_hYtxugD0pu9YxGLqLuTPdCWrKfD4qgLgOI6zcB2TozpZc5t6HozdC2K_lL6L2zbch9u9jPGU4tJzASOIlipWnvBw-dyST4npGwU7sUqDG7KALGbRsj1UPgmdly6zUZJq-d5RTJZm8Gh1-uPiIdGTozL85RMITdIU1C13mxjcwgKC3mCbRH-osBaJK7p9vs59xyliqBlZvP-uzUmXp8k_LC00zOhfs3YzVOLwjGH7JMbD-Eypl_wpAf80J1jNkPRA",
+  "encryptedAt": "2026-12-11T05:32:02.767Z"
+}
